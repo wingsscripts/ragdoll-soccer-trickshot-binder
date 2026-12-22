@@ -5,8 +5,9 @@ A small desktop app for **Ragdoll Soccer** that lets you trigger trickshot input
 ## ✨ Features
 
 - 🎮 **Two built-in combos**
-  - **Ruletka:** `Z` → `X` → `C`
-  - **Rainbow:** `X` → `X`
+  - **Roulette:** `Z` → `X` → `C`
+  - **Rainbow Flick:** `X` → `X`
+  - more soon...
 - 🖱️ **Flexible triggers** — assign a different mouse button or keyboard key to each combo.
 - 🟢 **Quick on/off control** — use the **RUN/STOP** button or press **F8**.
 - 🎨 **PySide6 interface** with a loading screen and custom app icon.
@@ -16,7 +17,6 @@ A small desktop app for **Ragdoll Soccer** that lets you trigger trickshot input
 
 - Python 3.10 or newer
 - Windows
-- Roblox with Ragdoll Soccer
 
 ## 🚀 Installation
 
